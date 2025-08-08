@@ -1,0 +1,7 @@
+Kako generisati fajlove iz gemnija
+https://marketplace.visualstudio.com/items?itemName=TCChan.gemini-code
+
+
+
+
+i have checked all steps you suggested. everything is as you suggested to be but still got 404 on http://localhost/chatBuntu/chats or http://localhost/chatBuntu/public/chats
